@@ -118,3 +118,7 @@ dsh plugin --profile desktop remove ai-short-answer-dsh
 ## Лицензия
 
 MIT. См. [LICENSE](LICENSE).
+
+---
+
+writtenBy('Closegamer', 2026)

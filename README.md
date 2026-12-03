@@ -118,3 +118,7 @@ dsh plugin --profile desktop remove ai-short-answer-dsh
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+writtenBy('Closegamer', 2026)
