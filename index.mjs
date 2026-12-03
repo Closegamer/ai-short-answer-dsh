@@ -1,3 +1,4 @@
+// writtenBy('Closegamer', 2026)
 // Short answers by default. Full detail only when the user asks for it.
 
 const INSTRUCTION = `Answer style (ai-short-answer):
