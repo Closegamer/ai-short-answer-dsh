@@ -1,0 +1,4 @@
+# The ai-short-answer bundle patch: one prompt section over the base profile.
+- insert:
+    - id: ai-short-answer
+      name: 'ai-short-answer-dsh'
